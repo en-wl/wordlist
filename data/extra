@@ -98,7 +98,7 @@
 60: blueshift <n>: blueshifts
 
 # Issue #281
-60: blueshift <v>: blueshifted, blueshifts, blueshifting
+60: blueshift <v>: blueshifted, blueshifting, blueshifts
 
 # Issue #316
 70: bohrium <n>: bohriums, bohrium's
@@ -810,7 +810,7 @@
 60: redshift <n>: redshifts
 
 # Issue #281
-60: redshift <v>: redshifted, redshifts, redshifting
+60: redshift <v>: redshifted, redshifting, redshifts
 
 # Issue #459
 70: refoulement <n>: refoulements
@@ -939,8 +939,8 @@
 60: B: tokenisation <n>
 
 # Issue #445
-60: A Z: tokenize <v>: tokenizes, tokenized, tokenizing
-60: B: tokenise <v>: tokenises, tokenised, tokenising
+60: A Z: tokenize <v>: tokenized, tokenizing, tokenizes
+60: B: tokenise <v>: tokenised, tokenising, tokenises
 
 # Issue #472
 70: A Z: tokenizer <n>: tokenizers, tokenizer's

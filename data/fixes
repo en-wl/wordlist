@@ -339,6 +339,9 @@ rive <v>: -, (riven | V: rived), -, -
 slit <v> {narrow→squint}: slitted_, -, -
 = 70 [-]: ...
 
+# Issue 547
+= sneak <v>: (sneaked | .: snuck), *, *
+
 speak <v>
 + 70: +: - <v>: spake
 

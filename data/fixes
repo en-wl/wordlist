@@ -365,6 +365,18 @@ AV B-: thru <pp>
 + thru <we> # drive-thru
 = 50 US: ...
 
+# Issue #546
+A C: tire <n> {wheel}: tires, tire's
+B: tyre <n> {wheel}: tyres, tyre's
+
+# Issue #546
+= A C: tire <v> {wheel}: tired, tiring, tires
+= B: tyre <v> {wheel}: tyred, tyring, tyres
+= 80: ...
+
+# Issue #546
+tired <aj> {→exhausted}
+
 trabecula <n>
 - 60 [extra]: ...
 

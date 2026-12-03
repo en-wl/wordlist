@@ -294,7 +294,12 @@ def adjustEntries(conn, f = None, *,
                     li.spellings = Spellings.parse(m['spellings'])
                     li.comments = Line.splitComments(m['comments'])
 
-                    gi.merge('defn_note', new_defn_note)
+                    if new_defn_note is None and action == 'add':
+                        # don't use the 'defn_note' var as the distinction
+                        # between None and an empty string is important here
+                        gi.merge('defn_note', m['defn_note'])
+                    else:
+                        gi.merge('defn_note', new_defn_note)
                     gi.merge('pos_class', m['pos_class'])
                     gi.merge('usage_note', m['usage_note'])
                     gi.merge('group_rank', noneIf(group_rank, Default))
